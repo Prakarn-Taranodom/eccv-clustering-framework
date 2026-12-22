@@ -259,7 +259,7 @@ Contributions are welcome! Please feel free to submit a Pull Request.
 ## 🔍 Related Work
 
 - **Implementation Repository:** [eccv-implementation](https://github.com/Prakarn-Taranodom/eccv-implementation) - Complete benchmark studies and real-world applications
-- **Research Paper:** [Link to paper when published]
+- **Research Paper: https://li01.tci-thaijo.org/index.php/sehs/article/view/267274
 - **Thesis:** This framework is part of a Master's thesis research
 
 ---
